@@ -19,6 +19,11 @@ classifiers = [
     "Topic :: Text Processing :: Linguistic",
 ]
 
+[project.urls]
+Homepage = "https://github.com/BobbyChew/emojifics"
+Repository = "https://github.com/BobbyChew/emojifics"
+Issues = "https://github.com/BobbyChew/emojifics/issues"
+
 [project.scripts]
 emojifics = "emojifics.__main__:main"
 

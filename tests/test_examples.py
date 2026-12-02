@@ -39,6 +39,12 @@ def main() -> int:
     waves = find("🌊")
     assert waves and waves[0].name == "wave" and waves[0].emoji == "🌊"
     assert lookup("🌊") is None
+    movies = find("movie")
+    assert movies and movies[0].kind == "classifier" and movies[0].name == "movies"
+    assert movies[0].emoji == "🎥"
+    assert all(hit.name != "blood" for hit in movies)
+    assert find("spiderman")[0].name == "spider"
+    assert find("spider-man")[0].name == "spider"
 
     for name in ("examples.csv", "review_posts.csv", "cover_slices.csv"):
         with (DATA_DIR / name).open(encoding="utf-8", newline="") as handle:

@@ -64,7 +64,7 @@ def main(argv: list[str] | None = None) -> int:
 
     found = sub.add_parser(
         "find",
-        help="Search keys, aliases, cues, notes, and emoji",
+        help="Search keys, aliases, classifiers, cues, notes, and emoji",
     )
     found.add_argument(
         "query",

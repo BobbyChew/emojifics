@@ -1,6 +1,6 @@
 # emojifics
 
-Context to picture vars. A word is emoji-sized Unicode: depicting signs, then an optional classifier. Length follows the source. The pictures are Unicode, so a skin (the system font, or a CDN font at display) draws them. This repository does not ship emoji artwork.
+emojifics turns tags or a short text into an emoji-sized Unicode word. A word is depicting signs, then an optional classifier. Length follows the source. The pictures are Unicode, so a skin (the system font, or a CDN font at display) draws them. This repository does not ship emoji artwork.
 
 See `data/grammar.md` for the word and `data/covering.md` for primaries, aliases, and cues.
 
@@ -43,7 +43,7 @@ python -m emojifics find 🌊
 python -m emojifics lookup wave
 ```
 
-`find` prints one hit per line: `kind`, `name`, `key`, picture. It matches primaries, aliases, cues, notes, and emoji. `lookup` stays an exact sign key.
+`find` prints one hit per line: `kind`, `name`, `key`, picture. It matches primaries, aliases, classifiers, cues, whole words in notes, and emoji. A compound such as `spiderman` reaches the sign it starts with. `lookup` stays an exact sign key.
 
 ## Layout
 

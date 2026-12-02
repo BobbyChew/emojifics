@@ -207,9 +207,10 @@ def lookup(concept: str, *, script: Script = "emoji") -> str | None:
 class FindHit:
     """One dictionary hit from ``find``.
 
-    ``kind`` is ``primary``, ``alias``, ``cue``, ``note``, or ``emoji``.
-    ``name`` is the English or the sign key that matched. ``key`` is the
-    primary, or several keys joined with ``|`` when a cue emits a short word.
+    ``kind`` is ``primary``, ``alias``, ``classifier``, ``cue``, ``note``, or
+    ``emoji``. ``name`` is the English or the sign key that matched. ``key``
+    is the primary, the classifier, or several keys joined with ``|`` when a
+    cue emits a short word.
     """
 
     kind: str
@@ -218,15 +219,48 @@ class FindHit:
     emoji: str
 
 
-_FIND_KIND_ORDER = {"primary": 0, "alias": 1, "cue": 2, "note": 3, "emoji": 4}
+_FIND_KIND_ORDER = {
+    "primary": 0,
+    "alias": 1,
+    "classifier": 2,
+    "cue": 3,
+    "note": 4,
+    "emoji": 5,
+}
 
 
 def _fold_picture(pic: str) -> str:
     return (pic or "").replace("\ufe0f", "").replace("\ufe0e", "")
 
 
+def _compact(text: str) -> str:
+    return "".join(ch for ch in text.casefold() if ch.isalnum())
+
+
+def _compact_prefix(query: str, key: str) -> bool:
+    """True when ``key`` starts a longer compound such as spider in spiderman."""
+    compact_q = _compact(query)
+    compact_key = _compact(key)
+    return (
+        len(compact_key) >= 4
+        and len(compact_q) > len(compact_key)
+        and compact_q.startswith(compact_key)
+    )
+
+
+def _note_tokens(notes: str) -> set[str]:
+    """Whole words in a note. Hyphenated compounds stay one token."""
+    tokens: set[str] = set()
+    for chunk in notes.replace("/", " ").split():
+        token = chunk.strip(".,;:()[]\"'`“”‘’—").casefold()
+        token = token.strip("-")
+        if token:
+            tokens.add(token)
+    return tokens
+
+
 def find(query: str) -> list[FindHit]:
-    """Search primaries, aliases, cues, notes, and emoji.
+    """Search primaries, aliases, classifiers, cues, notes, and emoji.
 
     ``lookup`` stays an exact sign key. ``healthcare`` is a cue: it shows
     up here and still returns ``None`` from ``lookup``. An emoji query
@@ -310,13 +344,10 @@ def find(query: str) -> list[FindHit]:
                         add(True, "alias", alias, key, signs[alias].emoji)
             elif len(folded) >= 3 and folded in key:
                 add(False, kind, key, primary, emoji)
+            elif _compact_prefix(folded, key):
+                add(False, kind, key, primary, emoji)
             notes = (row.get("notes") or "").strip()
-            if (
-                notes
-                and key != folded
-                and len(folded) >= 3
-                and folded in notes.casefold()
-            ):
+            if notes and key != folded and folded in _note_tokens(notes):
                 add(False, "note", key, primary, emoji)
 
         for cue, seq in load_aboutness():
@@ -329,6 +360,18 @@ def find(query: str) -> list[FindHit]:
                 add(cue == folded, "cue", cue, key_field, emoji)
             elif folded in keys:
                 add(True, "cue", cue, key_field, emoji)
+
+    for name, emoji in load_classifiers().items():
+        key = (name or "").strip().lower()
+        if not key or not emoji:
+            continue
+        label = key.replace("_", " ")
+        exact = folded in {key, label}
+        partial = (not exact) and len(folded) >= 3 and (
+            folded in key or folded in label
+        )
+        if exact or partial:
+            add(exact, "classifier", key, key, emoji)
 
     hits.sort()
     return [hit for _exact, _kind, _primary_first, _name, hit in hits]
