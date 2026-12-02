@@ -14,6 +14,8 @@ DATA_DIR = REPO_ROOT / "data"
 DEFAULT_PACK_DIR = REPO_ROOT / "assets" / "set"
 PACK_ENV = "EMOJIFICS_PACK"
 RECIPES_ENV = "EMOJIFICS_RECIPES"
+
+
 def _env(primary: str, _compat: str | None = None) -> str | None:
     return os.environ.get(primary)
 

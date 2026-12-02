@@ -51,7 +51,7 @@ Shown compose is **emoji** (including Unicode symbols at emoji size). Old “ban
 
 - Unicode / system emoji, including dingbats and keitai signs at emoji size.
 - MIT-licensed emoji artwork is a **good** source.
-- Review a third-party repository before it is cloned or vendored. No Apple/Google sheets. No Discord packs. No title-look drawings of logos, stills, or packages.
+- Review a third-party repo before clone or vendor. No Apple/Google sheets. No Discord packs. No title-look drawings of logos, stills, or packages.
 - Emoji binaries stay off git.
 
 ## Spirit (Egyptian order)
