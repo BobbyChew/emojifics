@@ -7,6 +7,12 @@ See `data/grammar.md` for the word and `data/covering.md` for primaries, aliases
 ## Install
 
 ```bash
+pip install emojifics
+```
+
+From a checkout:
+
+```bash
 pip install -e .
 python -m tests.test_examples
 ```
