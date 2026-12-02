@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local dumps
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# Local emoji pack. Recipes stay in git; binaries do not.
+assets/set/**
+!assets/set/.gitkeep
+!assets/set/README.md
+assets/set/**/*.png
+assets/set/**/*.jpg
+assets/set/**/*.jpeg
+assets/set/**/*.gif
+assets/set/**/*.webp
+assets/set/**/*.svg
+assets/set/**/*.ttf
+assets/set/**/*.otf
+assets/set/**/*.woff
+assets/set/**/*.woff2
+assets/set/**/*.eot
+assets/set/**/*.zip
+assets/set/**/*.tar
+assets/set/**/*.tar.gz
+assets/set/**/*.7z

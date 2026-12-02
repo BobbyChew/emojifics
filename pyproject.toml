@@ -1,0 +1,32 @@
+﻿[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emojifics"
+version = "0.3.0"
+description = "Context-to-sign pictures: emoji-sized Unicode words from tags or short text."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = ["emoji", "unicode", "pictograms", "lexicon", "signs"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+emojifics = "emojifics.__main__:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["emojifics*", "composer*"]
+
+[tool.setuptools.package-data]
+emojifics = ["py.typed", "recipes.json"]

@@ -1,0 +1,3003 @@
+{
+  "recipe_version": "0.3.27",
+  "classifiers": {
+    "movies": "🎥",
+    "tv": "📺",
+    "video_games": "🎮",
+    "books": "📖",
+    "albums": "🎵",
+    "food": "🥣",
+    "restaurants": "🍽️",
+    "hotels": "🛏️",
+    "venues": "🎭",
+    "hikes": "🥾",
+    "podcasts": "🎙️",
+    "apps": "📱",
+    "coffee": "☕",
+    "tourist": "🗺️",
+    "streamer_content": "📹",
+    "big_box": "🛒",
+    "comics": "💬"
+  },
+  "signs": {
+    "shark": {
+      "emoji": "🦈",
+      "notes": "aquatic predator"
+    },
+    "wave": {
+      "emoji": "🌊",
+      "gardiner": "N35",
+      "hiero": "𓈖",
+      "notes": "ocean / water surface"
+    },
+    "ocean": {
+      "alias_of": "wave"
+    },
+    "water": {
+      "alias_of": "wave"
+    },
+    "boat": {
+      "emoji": "🚤",
+      "gardiner": "P1",
+      "hiero": "𓊛",
+      "notes": "small craft / chase boat"
+    },
+    "swim": {
+      "emoji": "🏊",
+      "notes": "swimmer / person swimming"
+    },
+    "swimmer": {
+      "alias_of": "swim"
+    },
+    "scuba": {
+      "emoji": "🤿",
+      "notes": "diving mask / scuba"
+    },
+    "blood": {
+      "emoji": "🩸",
+      "notes": "injury / blood in water; shark-movie fifth mark (not scream)"
+    },
+    "scream": {
+      "emoji": "😱",
+      "notes": "fear / scream face — available"
+    },
+    "person": {
+      "emoji": "🧑",
+      "gardiner": "A1",
+      "hiero": "𓀀",
+      "notes": "generic human"
+    },
+    "house": {
+      "emoji": "🏠",
+      "gardiner": "O1",
+      "hiero": "𓉐",
+      "notes": "dwelling / home"
+    },
+    "car": {
+      "emoji": "🚗",
+      "notes": "road vehicle"
+    },
+    "fire": {
+      "emoji": "🔥",
+      "role": "classifier",
+      "gardiner": "Q7",
+      "hiero": "𓊮",
+      "notes": "flame / danger / heat"
+    },
+    "heart": {
+      "emoji": "❤️",
+      "gardiner": "F34",
+      "hiero": "𓄣",
+      "notes": "heart / mind / wish (ib); also love"
+    },
+    "book": {
+      "emoji": "📖",
+      "gardiner": "Y1A",
+      "hiero": "𓏜",
+      "notes": "reading material"
+    },
+    "passport": {
+      "emoji": "🛂",
+      "notes": "passport / visa control"
+    },
+    "visa": {
+      "alias_of": "passport"
+    },
+    "music": {
+      "emoji": "🎵",
+      "role": "classifier",
+      "gardiner": "Y7",
+      "hiero": "𓏢",
+      "notes": "audio / song"
+    },
+    "food": {
+      "emoji": "🥣",
+      "role": "classifier",
+      "gardiner": "X3",
+      "hiero": "𓏑",
+      "notes": "generic edible"
+    },
+    "mountain": {
+      "emoji": "⛰️",
+      "gardiner": "N26",
+      "hiero": "𓈋",
+      "notes": "peak / hike terrain"
+    },
+    "rock": {
+      "emoji": "🪨",
+      "notes": "stone / thrown rock"
+    },
+    "city": {
+      "emoji": "🏙️",
+      "gardiner": "O49",
+      "hiero": "𓊖",
+      "notes": "urban skyline"
+    },
+    "no": {
+      "emoji": "🚫",
+      "notes": "prohibition / ban"
+    },
+    "prohibition": {
+      "alias_of": "no"
+    },
+    "ghost": {
+      "emoji": "👻",
+      "notes": "spirit / haunt"
+    },
+    "lightning": {
+      "emoji": "⚡",
+      "notes": "electricity / bolt"
+    },
+    "plug": {
+      "emoji": "🔌",
+      "notes": "electric plug / outlet"
+    },
+    "battery": {
+      "emoji": "🔋",
+      "notes": "cell / battery"
+    },
+    "magnet": {
+      "emoji": "🧲",
+      "notes": "horseshoe magnet"
+    },
+    "electricity": {
+      "alias_of": "lightning"
+    },
+    "flashlight": {
+      "emoji": "🔦",
+      "notes": "torch / searchlight"
+    },
+    "ship": {
+      "emoji": "🚢",
+      "gardiner": "P1",
+      "hiero": "𓊛",
+      "notes": "large vessel / ocean liner"
+    },
+    "iceberg": {
+      "emoji": "🧊",
+      "notes": "ice / iceberg"
+    },
+    "ice": {
+      "alias_of": "iceberg"
+    },
+    "down": {
+      "emoji": "⬇️",
+      "notes": "sinking / downward"
+    },
+    "sink": {
+      "alias_of": "down"
+    },
+    "cold": {
+      "emoji": "🥶",
+      "notes": "freezing / cold face"
+    },
+    "freezing": {
+      "alias_of": "cold"
+    },
+    "swimming": {
+      "alias_of": "swim"
+    },
+    "key": {
+      "emoji": "🔑",
+      "notes": "unlock"
+    },
+    "ghostbuster": {
+      "alias_of": "no"
+    },
+    "ban": {
+      "alias_of": "no"
+    },
+    "electric": {
+      "alias_of": "lightning"
+    },
+    "bolt": {
+      "alias_of": "lightning"
+    },
+    "torch": {
+      "alias_of": "flashlight"
+    },
+    "searchlight": {
+      "alias_of": "flashlight"
+    },
+    "ocean_liner": {
+      "alias_of": "ship"
+    },
+    "ice_cube": {
+      "alias_of": "iceberg"
+    },
+    "sinking": {
+      "alias_of": "down"
+    },
+    "freeze": {
+      "alias_of": "cold"
+    },
+    "home": {
+      "alias_of": "house"
+    },
+    "dwelling": {
+      "alias_of": "house"
+    },
+    "auto": {
+      "alias_of": "car"
+    },
+    "vehicle": {
+      "alias_of": "car"
+    },
+    "flame": {
+      "alias_of": "fire"
+    },
+    "love": {
+      "alias_of": "heart"
+    },
+    "romance": {
+      "alias_of": "heart"
+    },
+    "song": {
+      "alias_of": "music"
+    },
+    "audio": {
+      "alias_of": "music"
+    },
+    "peak": {
+      "alias_of": "mountain"
+    },
+    "cityscape": {
+      "alias_of": "city"
+    },
+    "skyline": {
+      "alias_of": "city"
+    },
+    "urban": {
+      "alias_of": "city"
+    },
+    "predator": {
+      "alias_of": "shark"
+    },
+    "jaws": {
+      "alias_of": "shark"
+    },
+    "surf_water": {
+      "alias_of": "wave"
+    },
+    "sea": {
+      "alias_of": "wave"
+    },
+    "craft": {
+      "alias_of": "boat"
+    },
+    "speedboat": {
+      "alias_of": "boat"
+    },
+    "lifeboat": {
+      "alias_of": "boat"
+    },
+    "person_swimming": {
+      "alias_of": "swim"
+    },
+    "injury": {
+      "alias_of": "blood"
+    },
+    "fear": {
+      "alias_of": "scream"
+    },
+    "horror_face": {
+      "alias_of": "scream"
+    },
+    "spirit": {
+      "alias_of": "ghost"
+    },
+    "haunt": {
+      "alias_of": "ghost"
+    },
+    "reading": {
+      "alias_of": "book"
+    },
+    "edible": {
+      "alias_of": "food"
+    },
+    "meal": {
+      "alias_of": "food"
+    },
+    "human": {
+      "alias_of": "person"
+    },
+    "people": {
+      "alias_of": "person"
+    },
+    "thunder": {
+      "alias_of": "lightning"
+    },
+    "flood": {
+      "alias_of": "wave"
+    },
+    "dog": {
+      "emoji": "🐕",
+      "role": "classifier",
+      "gardiner": "E14",
+      "hiero": "𓃡",
+      "notes": "canine"
+    },
+    "puppy": {
+      "alias_of": "dog"
+    },
+    "cat": {
+      "emoji": "🐱",
+      "gardiner": "E13",
+      "hiero": "𓃠",
+      "notes": "feline"
+    },
+    "kitten": {
+      "alias_of": "cat"
+    },
+    "mouse": {
+      "emoji": "🐭",
+      "notes": "small rodent"
+    },
+    "rabbit": {
+      "emoji": "🐰",
+      "gardiner": "E34",
+      "hiero": "𓃹",
+      "notes": "hare / bunny"
+    },
+    "bunny": {
+      "alias_of": "rabbit"
+    },
+    "fox": {
+      "emoji": "🦊",
+      "notes": "cunning / wild canid"
+    },
+    "bear": {
+      "emoji": "🐻",
+      "notes": "large mammal"
+    },
+    "panda": {
+      "emoji": "🐼",
+      "notes": "giant panda"
+    },
+    "tiger": {
+      "emoji": "🐯",
+      "notes": "big cat"
+    },
+    "lion": {
+      "emoji": "🦁",
+      "role": "classifier",
+      "gardiner": "E22",
+      "hiero": "𓃬",
+      "notes": "big cat / pride"
+    },
+    "cow": {
+      "emoji": "🐮",
+      "gardiner": "E1",
+      "hiero": "𓃒",
+      "notes": "cattle"
+    },
+    "bull": {
+      "emoji": "🐂",
+      "gardiner": "E1",
+      "hiero": "𓃒",
+      "notes": "cattle / bull"
+    },
+    "pig": {
+      "emoji": "🐷",
+      "role": "classifier",
+      "gardiner": "E12",
+      "hiero": "𓃟",
+      "notes": "hog"
+    },
+    "goat": {
+      "emoji": "🐐",
+      "gardiner": "E8",
+      "hiero": "𓃙",
+      "notes": "kid / goat"
+    },
+    "donkey": {
+      "emoji": "🫏",
+      "role": "classifier",
+      "gardiner": "E7",
+      "hiero": "𓃘",
+      "notes": "ass"
+    },
+    "frog": {
+      "emoji": "🐸",
+      "role": "classifier",
+      "gardiner": "I7",
+      "hiero": "𓆏",
+      "notes": "amphibian"
+    },
+    "monkey": {
+      "emoji": "🐵",
+      "role": "classifier",
+      "gardiner": "E33",
+      "hiero": "𓃸",
+      "notes": "primate"
+    },
+    "chicken": {
+      "emoji": "🐔",
+      "notes": "hen / fowl"
+    },
+    "penguin": {
+      "emoji": "🐧",
+      "notes": "flightless bird"
+    },
+    "bird": {
+      "emoji": "🐦",
+      "notes": "generic avian"
+    },
+    "duck": {
+      "emoji": "🦆",
+      "gardiner": "G39",
+      "hiero": "𓅭",
+      "notes": "waterfowl"
+    },
+    "goose": {
+      "emoji": "🪿",
+      "gardiner": "G38",
+      "hiero": "𓅬",
+      "notes": "goose"
+    },
+    "eagle": {
+      "emoji": "🦅",
+      "notes": "raptor"
+    },
+    "owl": {
+      "emoji": "🦉",
+      "gardiner": "G17",
+      "hiero": "𓅓",
+      "notes": "night bird"
+    },
+    "bat": {
+      "emoji": "🦇",
+      "notes": "flying mammal"
+    },
+    "wolf": {
+      "emoji": "🐺",
+      "notes": "wild canid"
+    },
+    "horse": {
+      "emoji": "🐴",
+      "gardiner": "E6",
+      "hiero": "𓃗",
+      "notes": "equine"
+    },
+    "unicorn": {
+      "emoji": "🦄",
+      "notes": "mythic horse"
+    },
+    "deer": {
+      "emoji": "🦌",
+      "notes": "stag / doe"
+    },
+    "elephant": {
+      "emoji": "🐘",
+      "role": "classifier",
+      "gardiner": "E26",
+      "hiero": "𓃰",
+      "notes": "large pachyderm"
+    },
+    "hippo": {
+      "emoji": "🦛",
+      "role": "classifier",
+      "gardiner": "E25",
+      "hiero": "𓃯",
+      "notes": "hippopotamus"
+    },
+    "snake": {
+      "emoji": "🐍",
+      "gardiner": "I9",
+      "hiero": "𓆑",
+      "notes": "serpent"
+    },
+    "dragon": {
+      "emoji": "🐉",
+      "notes": "mythic reptile"
+    },
+    "dinosaur": {
+      "emoji": "🦕",
+      "notes": "sauropod"
+    },
+    "trex": {
+      "emoji": "🦖",
+      "notes": "tyrannosaur"
+    },
+    "whale": {
+      "emoji": "🐋",
+      "notes": "large cetacean"
+    },
+    "dolphin": {
+      "emoji": "🐬",
+      "notes": "cetacean"
+    },
+    "fish": {
+      "emoji": "🐟",
+      "gardiner": "K1",
+      "hiero": "𓆛",
+      "notes": "generic fish"
+    },
+    "octopus": {
+      "emoji": "🐙",
+      "notes": "cephalopod"
+    },
+    "butterfly": {
+      "emoji": "🦋",
+      "notes": "insect"
+    },
+    "bug": {
+      "emoji": "🐛",
+      "notes": "caterpillar / insect"
+    },
+    "bee": {
+      "emoji": "🐝",
+      "gardiner": "L2",
+      "hiero": "𓆤",
+      "notes": "honeybee"
+    },
+    "scarab": {
+      "emoji": "🪲",
+      "gardiner": "L1",
+      "hiero": "𓆣",
+      "notes": "dung beetle / kheper"
+    },
+    "spider": {
+      "emoji": "🕷️",
+      "notes": "arachnid"
+    },
+    "scorpion": {
+      "emoji": "🦂",
+      "notes": "arachnid"
+    },
+    "microbe": {
+      "emoji": "🦠",
+      "notes": "germ / virus"
+    },
+    "turtle": {
+      "emoji": "🐢",
+      "role": "classifier",
+      "gardiner": "I2",
+      "hiero": "𓆉",
+      "notes": "chelonian"
+    },
+    "crocodile": {
+      "emoji": "🐊",
+      "role": "classifier",
+      "gardiner": "I3",
+      "hiero": "𓆊",
+      "notes": "crocodilian"
+    },
+    "alligator": {
+      "alias_of": "crocodile"
+    },
+    "rat": {
+      "emoji": "🐀",
+      "notes": "rodent"
+    },
+    "dove": {
+      "emoji": "🕊️",
+      "notes": "peace bird"
+    },
+    "paw": {
+      "emoji": "🐾",
+      "notes": "animal tracks"
+    },
+    "office": {
+      "emoji": "🏢",
+      "role": "classifier",
+      "gardiner": "O27",
+      "hiero": "𓉹",
+      "notes": "office / hall"
+    },
+    "hospital": {
+      "emoji": "🏥",
+      "notes": "medical building"
+    },
+    "wheelchair": {
+      "emoji": "♿",
+      "notes": "access / wheelchair"
+    },
+    "crutches": {
+      "emoji": "🩼",
+      "notes": "walking aid"
+    },
+    "crutch": {
+      "alias_of": "crutches"
+    },
+    "elevator": {
+      "emoji": "🛗",
+      "notes": "lift"
+    },
+    "bank": {
+      "emoji": "🏦",
+      "notes": "financial building"
+    },
+    "usa": {
+      "emoji": "🇺🇸",
+      "notes": "united states"
+    },
+    "united_states": {
+      "alias_of": "usa"
+    },
+    "hotel": {
+      "emoji": "🏨",
+      "notes": "lodging building"
+    },
+    "school": {
+      "emoji": "🏫",
+      "notes": "education building"
+    },
+    "castle": {
+      "emoji": "🏰",
+      "gardiner": "O11",
+      "hiero": "𓉥",
+      "notes": "fortress / palace"
+    },
+    "church": {
+      "emoji": "⛪",
+      "notes": "christian building"
+    },
+    "mosque": {
+      "emoji": "🕌",
+      "notes": "islamic building"
+    },
+    "tent": {
+      "emoji": "⛺",
+      "gardiner": "O21",
+      "hiero": "𓉱",
+      "notes": "camping shelter"
+    },
+    "factory": {
+      "emoji": "🏭",
+      "notes": "industrial plant"
+    },
+    "tower": {
+      "emoji": "🗼",
+      "notes": "tall tower / catch tower; glyph is Tokyo Tower"
+    },
+    "stadium": {
+      "emoji": "🏟️",
+      "notes": "sports arena"
+    },
+    "museum": {
+      "emoji": "🏛️",
+      "notes": "classical building"
+    },
+    "desert": {
+      "emoji": "🏜️",
+      "role": "classifier",
+      "gardiner": "N25",
+      "hiero": "𓈉",
+      "notes": "arid land"
+    },
+    "island": {
+      "emoji": "🏝️",
+      "gardiner": "N18",
+      "hiero": "𓈀",
+      "notes": "desert island"
+    },
+    "park": {
+      "emoji": "🏞️",
+      "notes": "national park"
+    },
+    "beach": {
+      "emoji": "🏖️",
+      "notes": "sand / shore"
+    },
+    "camp": {
+      "emoji": "🏕️",
+      "notes": "camping"
+    },
+    "volcano": {
+      "emoji": "🌋",
+      "notes": "eruption / peak"
+    },
+    "bridge": {
+      "emoji": "🌉",
+      "notes": "night bridge"
+    },
+    "fountain": {
+      "emoji": "⛲",
+      "notes": "plaza fountain"
+    },
+    "liberty": {
+      "emoji": "🗽",
+      "notes": "statue of liberty"
+    },
+    "circus": {
+      "emoji": "🎪",
+      "notes": "circus tent"
+    },
+    "roller_coaster": {
+      "emoji": "🎢",
+      "notes": "amusement ride"
+    },
+    "door": {
+      "emoji": "🚪",
+      "gardiner": "O31",
+      "hiero": "𓉿",
+      "notes": "entry / gate"
+    },
+    "bed": {
+      "emoji": "🛏️",
+      "notes": "sleep furniture"
+    },
+    "couch": {
+      "emoji": "🛋️",
+      "notes": "sofa"
+    },
+    "night": {
+      "emoji": "🌃",
+      "role": "classifier",
+      "gardiner": "N2",
+      "hiero": "𓇰",
+      "notes": "night"
+    },
+    "sunrise": {
+      "emoji": "🌅",
+      "notes": "dawn / morning"
+    },
+    "sunset": {
+      "emoji": "🌇",
+      "notes": "dusk over city"
+    },
+    "map": {
+      "emoji": "🗺️",
+      "notes": "world map"
+    },
+    "compass": {
+      "emoji": "🧭",
+      "notes": "navigation"
+    },
+    "earth": {
+      "emoji": "🌍",
+      "gardiner": "N16",
+      "hiero": "𓇾",
+      "notes": "land / earth"
+    },
+    "bellhop": {
+      "emoji": "🛎️",
+      "notes": "service bell"
+    },
+    "bell": {
+      "emoji": "🔔",
+      "notes": "bell"
+    },
+    "sun": {
+      "emoji": "☀️",
+      "gardiner": "N5",
+      "hiero": "𓇳",
+      "notes": "day / heat"
+    },
+    "sky": {
+      "emoji": "🌌",
+      "gardiner": "N1",
+      "hiero": "𓇯",
+      "notes": "sky"
+    },
+    "cloud": {
+      "emoji": "☁️",
+      "notes": "overcast"
+    },
+    "rain": {
+      "emoji": "🌧️",
+      "notes": "rainfall"
+    },
+    "snow": {
+      "emoji": "❄️",
+      "notes": "snowfall / flake"
+    },
+    "snowman": {
+      "emoji": "⛄",
+      "notes": "snow figure"
+    },
+    "tornado": {
+      "emoji": "🌪️",
+      "role": "classifier",
+      "gardiner": "N4",
+      "hiero": "𓇲",
+      "notes": "twister / storm"
+    },
+    "fog": {
+      "emoji": "🌫️",
+      "notes": "mist / low visibility"
+    },
+    "wind": {
+      "emoji": "💨",
+      "gardiner": "P5",
+      "hiero": "𓊡",
+      "notes": "gust / breath / air"
+    },
+    "rainbow": {
+      "emoji": "🌈",
+      "notes": "spectrum after rain"
+    },
+    "umbrella": {
+      "emoji": "☔",
+      "notes": "rain cover"
+    },
+    "droplet": {
+      "emoji": "💧",
+      "notes": "drop / tear"
+    },
+    "star": {
+      "emoji": "⭐",
+      "gardiner": "N14",
+      "hiero": "𓇼",
+      "notes": "star"
+    },
+    "sparkles": {
+      "emoji": "✨",
+      "notes": "glitter / magic"
+    },
+    "moon": {
+      "emoji": "🌙",
+      "role": "classifier",
+      "gardiner": "N12",
+      "hiero": "𓇺",
+      "notes": "crescent / night"
+    },
+    "saturn": {
+      "emoji": "🪐",
+      "notes": "ringed planet"
+    },
+    "alarm": {
+      "emoji": "⏰",
+      "notes": "alarm clock"
+    },
+    "hourglass": {
+      "emoji": "⏳",
+      "notes": "time running"
+    },
+    "watch": {
+      "emoji": "⌚",
+      "notes": "wristwatch"
+    },
+    "calendar": {
+      "emoji": "📅",
+      "gardiner": "N11",
+      "hiero": "𓇹",
+      "notes": "month / date"
+    },
+    "clock": {
+      "emoji": "🕐",
+      "notes": "one o clock"
+    },
+    "morning": {
+      "alias_of": "sunrise"
+    },
+    "evening": {
+      "alias_of": "sunset"
+    },
+    "midnight": {
+      "alias_of": "night"
+    },
+    "dawn": {
+      "alias_of": "sunrise"
+    },
+    "tree": {
+      "emoji": "🌳",
+      "role": "classifier",
+      "gardiner": "M1",
+      "hiero": "𓆭",
+      "notes": "deciduous tree"
+    },
+    "evergreen": {
+      "emoji": "🌲",
+      "notes": "pine / fir"
+    },
+    "palm": {
+      "emoji": "🌴",
+      "notes": "palm tree"
+    },
+    "cactus": {
+      "emoji": "🌵",
+      "notes": "desert plant"
+    },
+    "clover": {
+      "emoji": "🍀",
+      "notes": "four-leaf luck"
+    },
+    "mushroom": {
+      "emoji": "🍄",
+      "notes": "fungus"
+    },
+    "blossom": {
+      "emoji": "🌸",
+      "gardiner": "M2",
+      "hiero": "𓆰",
+      "notes": "plant / flower"
+    },
+    "rose": {
+      "emoji": "🌹",
+      "notes": "flower"
+    },
+    "tulip": {
+      "emoji": "🌷",
+      "notes": "garden flower"
+    },
+    "taxi": {
+      "emoji": "🚕",
+      "notes": "cab"
+    },
+    "bus": {
+      "emoji": "🚌",
+      "notes": "coach"
+    },
+    "race_car": {
+      "emoji": "🏎️",
+      "notes": "formula car"
+    },
+    "police_car": {
+      "emoji": "🚓",
+      "notes": "patrol car"
+    },
+    "ambulance": {
+      "emoji": "🚑",
+      "notes": "emergency van"
+    },
+    "fire_engine": {
+      "emoji": "🚒",
+      "notes": "fire truck"
+    },
+    "delivery": {
+      "emoji": "🚚",
+      "notes": "delivery truck"
+    },
+    "truck": {
+      "emoji": "🚛",
+      "notes": "articulated lorry"
+    },
+    "fuel_pump": {
+      "emoji": "⛽",
+      "notes": "gas station / petrol"
+    },
+    "gas_pump": {
+      "alias_of": "fuel_pump"
+    },
+    "tractor": {
+      "emoji": "🚜",
+      "notes": "farm vehicle"
+    },
+    "motorcycle": {
+      "emoji": "🏍️",
+      "notes": "motorbike"
+    },
+    "bicycle": {
+      "emoji": "🚲",
+      "notes": "bike"
+    },
+    "helicopter": {
+      "emoji": "🚁",
+      "notes": "rotor craft"
+    },
+    "airplane": {
+      "emoji": "✈️",
+      "notes": "plane"
+    },
+    "plane": {
+      "alias_of": "airplane"
+    },
+    "rocket": {
+      "emoji": "🚀",
+      "notes": "spacecraft"
+    },
+    "ufo": {
+      "emoji": "🛸",
+      "notes": "flying saucer"
+    },
+    "train": {
+      "emoji": "🚆",
+      "notes": "railway train"
+    },
+    "metro": {
+      "emoji": "🚇",
+      "notes": "subway"
+    },
+    "locomotive": {
+      "emoji": "🚂",
+      "notes": "steam engine"
+    },
+    "sailboat": {
+      "emoji": "⛵",
+      "gardiner": "P1",
+      "hiero": "𓊛",
+      "notes": "sail craft"
+    },
+    "anchor": {
+      "emoji": "⚓",
+      "notes": "mooring"
+    },
+    "stop": {
+      "emoji": "🛑",
+      "notes": "stop sign"
+    },
+    "traffic_light": {
+      "emoji": "🚦",
+      "notes": "vertical lights"
+    },
+    "cone": {
+      "emoji": "🚧",
+      "notes": "construction barrier"
+    },
+    "soccer": {
+      "emoji": "⚽",
+      "notes": "football (association)"
+    },
+    "basketball": {
+      "emoji": "🏀",
+      "notes": "hoops"
+    },
+    "football": {
+      "emoji": "🏈",
+      "notes": "american football"
+    },
+    "baseball": {
+      "emoji": "⚾",
+      "notes": "ball and bat"
+    },
+    "tennis": {
+      "emoji": "🎾",
+      "notes": "racquet sport"
+    },
+    "volleyball": {
+      "emoji": "🏐",
+      "notes": "net sport"
+    },
+    "pool": {
+      "emoji": "🎱",
+      "notes": "billiards"
+    },
+    "hockey": {
+      "emoji": "🏒",
+      "notes": "ice hockey"
+    },
+    "golf": {
+      "emoji": "⛳",
+      "notes": "flag hole"
+    },
+    "fishing": {
+      "emoji": "🎣",
+      "notes": "rod and fish"
+    },
+    "run": {
+      "emoji": "🏃",
+      "notes": "runner"
+    },
+    "lift": {
+      "emoji": "🏋️",
+      "notes": "weightlifting"
+    },
+    "boxing": {
+      "emoji": "🥊",
+      "notes": "glove sport"
+    },
+    "martial_arts": {
+      "emoji": "🥋",
+      "notes": "uniform / judo"
+    },
+    "trophy": {
+      "emoji": "🏆",
+      "notes": "prize cup"
+    },
+    "gold": {
+      "emoji": "🥇",
+      "notes": "first medal"
+    },
+    "medal": {
+      "emoji": "🎖️",
+      "notes": "military medal / honor"
+    },
+    "military_medal": {
+      "alias_of": "medal"
+    },
+    "ticket": {
+      "emoji": "🎫",
+      "notes": "admission"
+    },
+    "surf": {
+      "emoji": "🏄",
+      "notes": "surfer"
+    },
+    "bowling": {
+      "emoji": "🎳",
+      "notes": "pins"
+    },
+    "dart": {
+      "emoji": "🎯",
+      "notes": "bullseye"
+    },
+    "bike": {
+      "alias_of": "bicycle"
+    },
+    "running": {
+      "alias_of": "run"
+    },
+    "man": {
+      "emoji": "👨",
+      "gardiner": "A1",
+      "hiero": "𓀀",
+      "notes": "adult male"
+    },
+    "woman": {
+      "emoji": "👩",
+      "gardiner": "B1",
+      "hiero": "𓁐",
+      "notes": "adult female"
+    },
+    "baby": {
+      "emoji": "👶",
+      "gardiner": "A17",
+      "hiero": "𓀔",
+      "notes": "infant"
+    },
+    "child": {
+      "emoji": "🧒",
+      "gardiner": "A17",
+      "hiero": "𓀔",
+      "notes": "kid"
+    },
+    "walk": {
+      "emoji": "🚶",
+      "role": "classifier",
+      "gardiner": "D54",
+      "hiero": "𓂻",
+      "notes": "movement / stride"
+    },
+    "walking": {
+      "alias_of": "walk"
+    },
+    "eat": {
+      "emoji": "😋",
+      "role": "classifier",
+      "gardiner": "A2",
+      "hiero": "𓀁",
+      "notes": "eating / drinking"
+    },
+    "eating": {
+      "alias_of": "eat"
+    },
+    "head": {
+      "emoji": "👤",
+      "gardiner": "D1",
+      "hiero": "𓁶",
+      "notes": "head"
+    },
+    "face": {
+      "emoji": "🙂",
+      "gardiner": "D2",
+      "hiero": "𓁷",
+      "notes": "face"
+    },
+    "hand": {
+      "emoji": "✋",
+      "gardiner": "D46",
+      "hiero": "𓂧",
+      "notes": "hand"
+    },
+    "arm": {
+      "emoji": "💪",
+      "gardiner": "D36",
+      "hiero": "𓂝",
+      "notes": "arm"
+    },
+    "leg": {
+      "emoji": "🦵",
+      "role": "classifier",
+      "gardiner": "D56",
+      "hiero": "𓂾",
+      "notes": "leg"
+    },
+    "foot": {
+      "emoji": "🦶",
+      "gardiner": "D58",
+      "hiero": "𓃀",
+      "notes": "foot"
+    },
+    "ear": {
+      "emoji": "👂",
+      "gardiner": "D18",
+      "hiero": "𓂈",
+      "notes": "ear"
+    },
+    "nose": {
+      "emoji": "👃",
+      "role": "classifier",
+      "gardiner": "D19",
+      "hiero": "𓂉",
+      "notes": "nose"
+    },
+    "hair": {
+      "emoji": "💇",
+      "role": "classifier",
+      "gardiner": "D3",
+      "hiero": "𓁸",
+      "notes": "hair"
+    },
+    "soldier": {
+      "emoji": "🪖",
+      "gardiner": "A12",
+      "hiero": "𓀎",
+      "notes": "army / soldier"
+    },
+    "army": {
+      "alias_of": "soldier"
+    },
+    "strike": {
+      "emoji": "👊",
+      "role": "classifier",
+      "gardiner": "A24",
+      "hiero": "𓀜",
+      "notes": "force / effort"
+    },
+    "cop": {
+      "emoji": "👮",
+      "notes": "police officer"
+    },
+    "police": {
+      "alias_of": "cop"
+    },
+    "detective": {
+      "emoji": "🕵️",
+      "notes": "investigator"
+    },
+    "worker": {
+      "emoji": "👷",
+      "notes": "construction worker"
+    },
+    "prince": {
+      "emoji": "🤴",
+      "notes": "royal male"
+    },
+    "princess": {
+      "emoji": "👸",
+      "notes": "royal female"
+    },
+    "bride": {
+      "emoji": "👰",
+      "notes": "wedding"
+    },
+    "santa": {
+      "emoji": "🎅",
+      "notes": "claus"
+    },
+    "mage": {
+      "emoji": "🧙",
+      "notes": "wizard / witch"
+    },
+    "wizard": {
+      "alias_of": "mage"
+    },
+    "fairy": {
+      "emoji": "🧚",
+      "notes": "pixie"
+    },
+    "vampire": {
+      "emoji": "🧛",
+      "notes": "undead"
+    },
+    "mermaid": {
+      "emoji": "🧜",
+      "notes": "sea person"
+    },
+    "zombie": {
+      "emoji": "🧟",
+      "notes": "undead walker"
+    },
+    "hero": {
+      "emoji": "🦸",
+      "notes": "superhero"
+    },
+    "villain": {
+      "emoji": "🦹",
+      "notes": "supervillain"
+    },
+    "ninja": {
+      "emoji": "🥷",
+      "notes": "stealth fighter"
+    },
+    "clown": {
+      "emoji": "🤡",
+      "notes": "circus face"
+    },
+    "cowboy": {
+      "emoji": "🤠",
+      "notes": "western"
+    },
+    "robot": {
+      "emoji": "🤖",
+      "notes": "machine person"
+    },
+    "alien": {
+      "emoji": "👽",
+      "notes": "extraterrestrial"
+    },
+    "invader": {
+      "emoji": "👾",
+      "notes": "space invader"
+    },
+    "pumpkin": {
+      "emoji": "🎃",
+      "notes": "jack-o-lantern"
+    },
+    "devil": {
+      "emoji": "😈",
+      "notes": "smiling horned"
+    },
+    "angel": {
+      "emoji": "😇",
+      "notes": "halo face"
+    },
+    "skull": {
+      "emoji": "💀",
+      "notes": "death / bones"
+    },
+    "poison": {
+      "emoji": "☠️",
+      "notes": "skull and crossbones"
+    },
+    "doctor": {
+      "emoji": "🩺",
+      "notes": "stethoscope / medic"
+    },
+    "stethoscope": {
+      "alias_of": "doctor"
+    },
+    "cook": {
+      "emoji": "🍳",
+      "notes": "frying pan / chef"
+    },
+    "artist": {
+      "emoji": "🎨",
+      "notes": "palette"
+    },
+    "scientist": {
+      "emoji": "🔬",
+      "notes": "microscope"
+    },
+    "mechanic": {
+      "emoji": "🔧",
+      "notes": "wrench"
+    },
+    "judge": {
+      "emoji": "⚖️",
+      "notes": "scales"
+    },
+    "student": {
+      "emoji": "🎒",
+      "notes": "backpack / school"
+    },
+    "singer": {
+      "emoji": "🎤",
+      "notes": "microphone"
+    },
+    "crown": {
+      "emoji": "👑",
+      "gardiner": "S1",
+      "hiero": "𓋑",
+      "notes": "royalty / white crown"
+    },
+    "graduate": {
+      "emoji": "🎓",
+      "notes": "mortarboard"
+    },
+    "cool": {
+      "emoji": "😎",
+      "notes": "sunglasses face"
+    },
+    "sleep": {
+      "emoji": "😴",
+      "notes": "sleeping face"
+    },
+    "angry": {
+      "emoji": "😡",
+      "notes": "enraged"
+    },
+    "cry": {
+      "emoji": "😭",
+      "notes": "sobbing"
+    },
+    "think": {
+      "emoji": "🤔",
+      "role": "classifier",
+      "gardiner": "A2",
+      "hiero": "𓀁",
+      "notes": "thinking"
+    },
+    "shush": {
+      "emoji": "🤫",
+      "notes": "quiet"
+    },
+    "mind_blown": {
+      "emoji": "🤯",
+      "notes": "exploding head"
+    },
+    "party_face": {
+      "emoji": "🥳",
+      "notes": "celebration face"
+    },
+    "sick": {
+      "emoji": "🤒",
+      "notes": "thermometer face"
+    },
+    "thermometer": {
+      "emoji": "🌡️",
+      "notes": "temperature gauge"
+    },
+    "injured": {
+      "emoji": "🤕",
+      "role": "classifier",
+      "gardiner": "D57",
+      "hiero": "𓂿",
+      "notes": "bandage head / injury"
+    },
+    "woozy": {
+      "emoji": "🥴",
+      "notes": "dizzy drunk"
+    },
+    "hot": {
+      "emoji": "🥵",
+      "notes": "overheating"
+    },
+    "mask": {
+      "emoji": "😷",
+      "notes": "medical mask"
+    },
+    "poop": {
+      "emoji": "💩",
+      "notes": "dung / comedy"
+    },
+    "pizza": {
+      "emoji": "🍕",
+      "notes": "slice"
+    },
+    "burger": {
+      "emoji": "🍔",
+      "notes": "hamburger"
+    },
+    "fries": {
+      "emoji": "🍟",
+      "notes": "french fries"
+    },
+    "french_fries": {
+      "alias_of": "fries"
+    },
+    "hotdog": {
+      "emoji": "🌭",
+      "notes": "frankfurter"
+    },
+    "taco": {
+      "emoji": "🌮",
+      "notes": "folded tortilla"
+    },
+    "burrito": {
+      "emoji": "🌯",
+      "notes": "wrapped"
+    },
+    "sandwich": {
+      "emoji": "🥪",
+      "notes": "bread meal"
+    },
+    "bread": {
+      "emoji": "🍞",
+      "gardiner": "X2",
+      "hiero": "𓏐",
+      "notes": "loaf"
+    },
+    "croissant": {
+      "emoji": "🥐",
+      "notes": "pastry"
+    },
+    "cheese": {
+      "emoji": "🧀",
+      "notes": "wedge"
+    },
+    "steak": {
+      "emoji": "🥩",
+      "notes": "cut of meat"
+    },
+    "meat": {
+      "alias_of": "steak"
+    },
+    "poultry": {
+      "emoji": "🍗",
+      "notes": "poultry leg"
+    },
+    "bacon": {
+      "emoji": "🥓",
+      "notes": "cured meat"
+    },
+    "egg": {
+      "emoji": "🥚",
+      "notes": "shell egg"
+    },
+    "salad": {
+      "emoji": "🥗",
+      "notes": "green bowl"
+    },
+    "spaghetti": {
+      "emoji": "🍝",
+      "notes": "pasta"
+    },
+    "ramen": {
+      "emoji": "🍜",
+      "notes": "noodle bowl"
+    },
+    "stew": {
+      "emoji": "🍲",
+      "notes": "pot of food"
+    },
+    "sushi": {
+      "emoji": "🍣",
+      "notes": "nigiri"
+    },
+    "bento": {
+      "emoji": "🍱",
+      "notes": "box meal"
+    },
+    "rice": {
+      "emoji": "🍚",
+      "notes": "cooked rice"
+    },
+    "dumpling": {
+      "emoji": "🥟",
+      "notes": "potsticker"
+    },
+    "ice_cream": {
+      "emoji": "🍦",
+      "notes": "soft serve"
+    },
+    "soft_serve": {
+      "alias_of": "ice_cream"
+    },
+    "cookie": {
+      "emoji": "🍪",
+      "notes": "biscuit"
+    },
+    "birthday": {
+      "emoji": "🎂",
+      "notes": "birthday cake"
+    },
+    "cake": {
+      "emoji": "🍰",
+      "notes": "shortcake"
+    },
+    "chocolate": {
+      "emoji": "🍫",
+      "notes": "bar"
+    },
+    "candy": {
+      "emoji": "🍬",
+      "notes": "sweet"
+    },
+    "lollipop": {
+      "emoji": "🍭",
+      "notes": "sucking candy"
+    },
+    "coffee": {
+      "emoji": "☕",
+      "notes": "hot beverage"
+    },
+    "tea": {
+      "emoji": "🍵",
+      "notes": "teacup"
+    },
+    "teacup": {
+      "alias_of": "tea"
+    },
+    "champagne": {
+      "emoji": "🍾",
+      "notes": "popping bottle"
+    },
+    "wine": {
+      "emoji": "🍷",
+      "notes": "red glass"
+    },
+    "cocktail": {
+      "emoji": "🍸",
+      "notes": "martini"
+    },
+    "beer": {
+      "emoji": "🍺",
+      "gardiner": "W22",
+      "hiero": "𓏊",
+      "notes": "mug / beer"
+    },
+    "whiskey": {
+      "emoji": "🥃",
+      "notes": "tumbler"
+    },
+    "soda": {
+      "emoji": "🥤",
+      "notes": "cup with straw"
+    },
+    "cola": {
+      "alias_of": "soda"
+    },
+    "salt": {
+      "emoji": "🧂",
+      "notes": "shaker"
+    },
+    "potato": {
+      "emoji": "🥔",
+      "notes": "tuber"
+    },
+    "carrot": {
+      "emoji": "🥕",
+      "notes": "root"
+    },
+    "corn": {
+      "emoji": "🌽",
+      "notes": "ear"
+    },
+    "chili": {
+      "emoji": "🌶️",
+      "notes": "hot pepper"
+    },
+    "tomato": {
+      "emoji": "🍅",
+      "notes": "fruit veg"
+    },
+    "avocado": {
+      "emoji": "🥑",
+      "notes": "green fruit"
+    },
+    "apple": {
+      "emoji": "🍎",
+      "notes": "red apple"
+    },
+    "lemon": {
+      "emoji": "🍋",
+      "notes": "citrus"
+    },
+    "banana": {
+      "emoji": "🍌",
+      "notes": "fruit"
+    },
+    "watermelon": {
+      "emoji": "🍉",
+      "notes": "sliced melon"
+    },
+    "grapes": {
+      "emoji": "🍇",
+      "notes": "bunch"
+    },
+    "strawberry": {
+      "emoji": "🍓",
+      "notes": "berry"
+    },
+    "peach": {
+      "emoji": "🍑",
+      "notes": "stone fruit"
+    },
+    "pineapple": {
+      "emoji": "🍍",
+      "notes": "tropical fruit"
+    },
+    "popcorn": {
+      "emoji": "🍿",
+      "notes": "cinema snack"
+    },
+    "fork": {
+      "emoji": "🍴",
+      "notes": "fork and knife"
+    },
+    "plate": {
+      "emoji": "🍽️",
+      "notes": "fork knife plate"
+    },
+    "pasta": {
+      "alias_of": "spaghetti"
+    },
+    "noodles": {
+      "alias_of": "ramen"
+    },
+    "chef": {
+      "alias_of": "cook"
+    },
+    "gun": {
+      "emoji": "🔫",
+      "notes": "pistol (water gun glyph)"
+    },
+    "pistol": {
+      "alias_of": "gun"
+    },
+    "dagger": {
+      "emoji": "🗡️",
+      "notes": "knife weapon"
+    },
+    "swords": {
+      "emoji": "⚔️",
+      "notes": "crossed swords"
+    },
+    "sword": {
+      "alias_of": "swords"
+    },
+    "bow": {
+      "emoji": "🏹",
+      "gardiner": "T10",
+      "hiero": "𓌔",
+      "notes": "bow and arrow"
+    },
+    "axe": {
+      "emoji": "🪓",
+      "role": "classifier",
+      "gardiner": "T7A",
+      "hiero": "𓌏",
+      "notes": "wood axe / battle-axe"
+    },
+    "knife": {
+      "emoji": "🔪",
+      "role": "classifier",
+      "gardiner": "T34",
+      "hiero": "𓌰",
+      "notes": "kitchen knife"
+    },
+    "bomb": {
+      "emoji": "💣",
+      "notes": "explosive"
+    },
+    "shield": {
+      "emoji": "🛡️",
+      "role": "classifier",
+      "gardiner": "T36",
+      "hiero": "𓌲",
+      "notes": "defense"
+    },
+    "firecracker": {
+      "emoji": "🧨",
+      "notes": "explosive stick"
+    },
+    "boom": {
+      "emoji": "💥",
+      "notes": "collision / blast"
+    },
+    "wrench": {
+      "alias_of": "mechanic"
+    },
+    "trap": {
+      "emoji": "🪤",
+      "notes": "mouse trap"
+    },
+    "cage": {
+      "emoji": "⛓️",
+      "notes": "bars / cage / chains"
+    },
+    "lock": {
+      "emoji": "🔒",
+      "notes": "closed padlock"
+    },
+    "unlock": {
+      "emoji": "🔓",
+      "notes": "open padlock"
+    },
+    "search": {
+      "emoji": "🔍",
+      "notes": "magnifier"
+    },
+    "bulb": {
+      "emoji": "💡",
+      "notes": "idea / light"
+    },
+    "candle": {
+      "emoji": "🕯️",
+      "notes": "flame light"
+    },
+    "camera": {
+      "emoji": "📷",
+      "notes": "still camera"
+    },
+    "clapper": {
+      "emoji": "🎬",
+      "notes": "slate"
+    },
+    "television": {
+      "emoji": "📺",
+      "notes": "tv set"
+    },
+    "radio": {
+      "emoji": "📻",
+      "notes": "radio set"
+    },
+    "phone": {
+      "emoji": "📱",
+      "notes": "mobile"
+    },
+    "telephone": {
+      "alias_of": "phone"
+    },
+    "laptop": {
+      "emoji": "💻",
+      "notes": "notebook computer"
+    },
+    "joystick": {
+      "emoji": "🕹️",
+      "notes": "game stick"
+    },
+    "dice": {
+      "emoji": "🎲",
+      "notes": "game die"
+    },
+    "puzzle": {
+      "emoji": "🧩",
+      "notes": "jigsaw"
+    },
+    "chess": {
+      "emoji": "♟️",
+      "notes": "pawn"
+    },
+    "balloon": {
+      "emoji": "🎈",
+      "notes": "party balloon"
+    },
+    "party": {
+      "emoji": "🎉",
+      "notes": "popper"
+    },
+    "gift": {
+      "emoji": "🎁",
+      "notes": "wrapped present"
+    },
+    "envelope": {
+      "emoji": "✉️",
+      "notes": "mail"
+    },
+    "package": {
+      "emoji": "📦",
+      "role": "classifier",
+      "gardiner": "Q5",
+      "hiero": "𓊬",
+      "notes": "box"
+    },
+    "pencil": {
+      "emoji": "✏️",
+      "notes": "write"
+    },
+    "memo": {
+      "emoji": "📝",
+      "notes": "notepad"
+    },
+    "briefcase": {
+      "emoji": "💼",
+      "notes": "work bag"
+    },
+    "luggage": {
+      "emoji": "🧳",
+      "notes": "suitcase"
+    },
+    "backpack": {
+      "alias_of": "student"
+    },
+    "glasses": {
+      "emoji": "👓",
+      "notes": "spectacles"
+    },
+    "ring": {
+      "emoji": "💍",
+      "notes": "jewel band"
+    },
+    "necklace": {
+      "emoji": "📿",
+      "notes": "beads / necklace"
+    },
+    "gem": {
+      "emoji": "💎",
+      "notes": "diamond"
+    },
+    "dna": {
+      "emoji": "🧬",
+      "notes": "double helix"
+    },
+    "test_tube": {
+      "emoji": "🧪",
+      "notes": "lab glass"
+    },
+    "syringe": {
+      "emoji": "💉",
+      "notes": "shot"
+    },
+    "pill": {
+      "emoji": "💊",
+      "notes": "capsule"
+    },
+    "bandage": {
+      "emoji": "🩹",
+      "notes": "adhesive"
+    },
+    "brain": {
+      "emoji": "🧠",
+      "notes": "mind"
+    },
+    "eye": {
+      "emoji": "👁️",
+      "gardiner": "D4",
+      "hiero": "𓁹",
+      "notes": "eye / see"
+    },
+    "hole": {
+      "emoji": "🕳️",
+      "notes": "pit / shaft"
+    },
+    "mine": {
+      "alias_of": "hole"
+    },
+    "speech": {
+      "emoji": "💬",
+      "role": "classifier",
+      "gardiner": "A2",
+      "hiero": "𓀁",
+      "notes": "speech / comics"
+    },
+    "thought": {
+      "emoji": "💭",
+      "notes": "thought balloon"
+    },
+    "zzz": {
+      "emoji": "💤",
+      "notes": "sleeping"
+    },
+    "money": {
+      "emoji": "💰",
+      "notes": "bag"
+    },
+    "dollar": {
+      "emoji": "💵",
+      "notes": "banknote"
+    },
+    "card": {
+      "emoji": "💳",
+      "notes": "credit card"
+    },
+    "upchart": {
+      "emoji": "📈",
+      "notes": "trend up"
+    },
+    "crystal_ball": {
+      "emoji": "🔮",
+      "notes": "fortune"
+    },
+    "wand": {
+      "emoji": "🪄",
+      "notes": "magic stick"
+    },
+    "drum": {
+      "emoji": "🥁",
+      "notes": "percussion"
+    },
+    "guitar": {
+      "emoji": "🎸",
+      "notes": "strings"
+    },
+    "piano": {
+      "emoji": "🎹",
+      "notes": "keyboard instrument"
+    },
+    "headphones": {
+      "emoji": "🎧",
+      "notes": "audio"
+    },
+    "mic": {
+      "alias_of": "singer"
+    },
+    "gamepad": {
+      "emoji": "🎮",
+      "notes": "video game"
+    },
+    "newspaper": {
+      "emoji": "📰",
+      "notes": "press"
+    },
+    "scroll": {
+      "emoji": "📜",
+      "gardiner": "Y1A",
+      "hiero": "𓏜",
+      "notes": "papyrus / book"
+    },
+    "scissors": {
+      "emoji": "✂️",
+      "notes": "cut"
+    },
+    "trash": {
+      "emoji": "🗑️",
+      "notes": "wastebasket"
+    },
+    "cigarette": {
+      "emoji": "🚬",
+      "notes": "smoking"
+    },
+    "coffin": {
+      "emoji": "⚰️",
+      "role": "classifier",
+      "gardiner": "Q6",
+      "hiero": "𓊭",
+      "notes": "casket"
+    },
+    "headstone": {
+      "emoji": "🪦",
+      "notes": "grave"
+    },
+    "teddy": {
+      "emoji": "🧸",
+      "notes": "teddy bear"
+    },
+    "antenna": {
+      "emoji": "📡",
+      "notes": "satellite dish"
+    },
+    "telescope": {
+      "emoji": "🔭",
+      "notes": "stargaze"
+    },
+    "fire_extinguisher": {
+      "emoji": "🧯",
+      "notes": "safety"
+    },
+    "plush": {
+      "alias_of": "teddy"
+    },
+    "no_entry": {
+      "emoji": "⛔",
+      "notes": "do not enter"
+    },
+    "no_smoking": {
+      "emoji": "🚭",
+      "notes": "smoking ban"
+    },
+    "warning": {
+      "emoji": "⚠️",
+      "notes": "caution"
+    },
+    "question": {
+      "emoji": "❓",
+      "notes": "unknown"
+    },
+    "exclamation": {
+      "emoji": "❗",
+      "notes": "emphasis"
+    },
+    "check": {
+      "emoji": "✅",
+      "notes": "ok / done"
+    },
+    "x_mark": {
+      "emoji": "❌",
+      "notes": "cancel / no"
+    },
+    "up": {
+      "emoji": "⬆️",
+      "notes": "upward"
+    },
+    "recycle": {
+      "emoji": "♻️",
+      "notes": "reuse"
+    },
+    "radioactive": {
+      "emoji": "☢️",
+      "notes": "nuclear mark"
+    },
+    "biohazard": {
+      "emoji": "☣️",
+      "notes": "hazard mark"
+    },
+    "peace": {
+      "emoji": "☮️",
+      "notes": "peace sign"
+    },
+    "atom": {
+      "emoji": "⚛️",
+      "notes": "science mark"
+    },
+    "finish": {
+      "emoji": "🏁",
+      "notes": "checkered flag"
+    },
+    "white_flag": {
+      "emoji": "🏳️",
+      "notes": "surrender"
+    },
+    "pirate": {
+      "emoji": "🏴‍☠️",
+      "notes": "jolly roger"
+    },
+    "mute": {
+      "emoji": "🔇",
+      "notes": "silenced"
+    },
+    "eighteen": {
+      "emoji": "🔞",
+      "notes": "adults only"
+    },
+    "mouth": {
+      "emoji": "👄",
+      "gardiner": "D21",
+      "hiero": "𓂋",
+      "notes": "mouth / lips"
+    },
+    "goblin": {
+      "emoji": "👺",
+      "notes": "tengu"
+    },
+    "witch": {
+      "alias_of": "mage"
+    },
+    "superhero": {
+      "alias_of": "hero"
+    },
+    "supervillain": {
+      "alias_of": "villain"
+    },
+    "hike": {
+      "emoji": "🥾",
+      "notes": "hiking boot"
+    },
+    "boot": {
+      "alias_of": "hike"
+    },
+    "abduction": {
+      "alias_of": "alien"
+    },
+    "spaceship": {
+      "alias_of": "rocket"
+    },
+    "saucer": {
+      "alias_of": "ufo"
+    },
+    "explosion": {
+      "alias_of": "boom"
+    },
+    "blast": {
+      "alias_of": "boom"
+    },
+    "weapon": {
+      "alias_of": "swords"
+    },
+    "archery": {
+      "alias_of": "bow"
+    },
+    "potion": {
+      "alias_of": "test_tube"
+    },
+    "lab": {
+      "alias_of": "scientist"
+    },
+    "magic": {
+      "alias_of": "wand"
+    },
+    "fortune": {
+      "alias_of": "crystal_ball"
+    },
+    "grave": {
+      "alias_of": "headstone"
+    },
+    "death": {
+      "emoji": "💀",
+      "role": "classifier",
+      "gardiner": "A14A",
+      "hiero": "𓀑",
+      "notes": "death (mt)"
+    },
+    "graveyard": {
+      "alias_of": "headstone"
+    },
+    "smoke": {
+      "alias_of": "cigarette"
+    },
+    "cinema": {
+      "alias_of": "clapper"
+    },
+    "stage": {
+      "emoji": "🎭",
+      "notes": "performing arts"
+    },
+    "theater": {
+      "alias_of": "stage"
+    },
+    "mask_theater": {
+      "alias_of": "stage"
+    },
+    "game": {
+      "alias_of": "gamepad"
+    },
+    "videogame": {
+      "alias_of": "gamepad"
+    },
+    "controller": {
+      "alias_of": "gamepad"
+    },
+    "headline": {
+      "alias_of": "newspaper"
+    },
+    "mail": {
+      "alias_of": "envelope"
+    },
+    "box": {
+      "alias_of": "package"
+    },
+    "present": {
+      "alias_of": "gift"
+    },
+    "celebrate": {
+      "alias_of": "party"
+    },
+    "target": {
+      "alias_of": "dart"
+    },
+    "prize": {
+      "alias_of": "trophy"
+    },
+    "winner": {
+      "alias_of": "gold"
+    },
+    "race": {
+      "alias_of": "finish"
+    },
+    "surrender": {
+      "alias_of": "white_flag"
+    },
+    "nuclear": {
+      "alias_of": "radioactive"
+    },
+    "hazard": {
+      "alias_of": "biohazard"
+    },
+    "science": {
+      "alias_of": "atom"
+    },
+    "idea": {
+      "alias_of": "bulb"
+    },
+    "light": {
+      "alias_of": "bulb"
+    },
+    "time": {
+      "alias_of": "alarm"
+    },
+    "wait": {
+      "alias_of": "hourglass"
+    },
+    "date": {
+      "alias_of": "calendar"
+    },
+    "navigate": {
+      "alias_of": "compass"
+    },
+    "world": {
+      "alias_of": "earth"
+    },
+    "planet": {
+      "alias_of": "saturn"
+    },
+    "storm": {
+      "alias_of": "tornado"
+    },
+    "drought": {
+      "alias_of": "desert"
+    },
+    "jungle": {
+      "alias_of": "palm"
+    },
+    "forest": {
+      "alias_of": "evergreen"
+    },
+    "garden": {
+      "alias_of": "tulip"
+    },
+    "luck": {
+      "alias_of": "clover"
+    },
+    "flower": {
+      "alias_of": "blossom"
+    },
+    "pet": {
+      "alias_of": "dog"
+    },
+    "canine": {
+      "alias_of": "dog"
+    },
+    "feline": {
+      "alias_of": "cat"
+    },
+    "serpent": {
+      "alias_of": "snake"
+    },
+    "insect": {
+      "alias_of": "bug"
+    },
+    "germ": {
+      "alias_of": "microbe"
+    },
+    "virus": {
+      "alias_of": "microbe"
+    },
+    "undead": {
+      "alias_of": "zombie"
+    },
+    "wizard_hat": {
+      "alias_of": "mage"
+    },
+    "royalty": {
+      "alias_of": "crown"
+    },
+    "wedding": {
+      "alias_of": "bride"
+    },
+    "medic": {
+      "alias_of": "doctor"
+    },
+    "chef_hat": {
+      "alias_of": "cook"
+    },
+    "palette": {
+      "alias_of": "artist"
+    },
+    "microscope": {
+      "alias_of": "scientist"
+    },
+    "scales": {
+      "alias_of": "judge"
+    },
+    "backpacker": {
+      "alias_of": "student"
+    },
+    "karaoke": {
+      "alias_of": "singer"
+    },
+    "west": {
+      "alias_of": "cowboy"
+    },
+    "circus_face": {
+      "alias_of": "clown"
+    },
+    "jackolantern": {
+      "alias_of": "pumpkin"
+    },
+    "halloween": {
+      "alias_of": "pumpkin"
+    },
+    "mind": {
+      "alias_of": "brain"
+    },
+    "see": {
+      "alias_of": "eye"
+    },
+    "pit": {
+      "alias_of": "hole"
+    },
+    "comic": {
+      "emoji": "💬",
+      "notes": "speech / comics"
+    },
+    "bubble": {
+      "alias_of": "thought"
+    },
+    "cash": {
+      "alias_of": "money"
+    },
+    "banknote": {
+      "alias_of": "dollar"
+    },
+    "credit": {
+      "alias_of": "card"
+    },
+    "trend": {
+      "alias_of": "upchart"
+    },
+    "cut": {
+      "alias_of": "scissors"
+    },
+    "waste": {
+      "alias_of": "trash"
+    },
+    "grave_marker": {
+      "alias_of": "headstone"
+    },
+    "casket": {
+      "alias_of": "coffin"
+    },
+    "plushie": {
+      "alias_of": "teddy"
+    },
+    "stargaze": {
+      "alias_of": "telescope"
+    },
+    "broadcast": {
+      "alias_of": "antenna"
+    },
+    "extinguisher": {
+      "alias_of": "fire_extinguisher"
+    },
+    "diamond": {
+      "alias_of": "gem"
+    },
+    "jewel": {
+      "alias_of": "ring"
+    },
+    "schoolbag": {
+      "alias_of": "student"
+    },
+    "suitcase": {
+      "alias_of": "luggage"
+    },
+    "workbag": {
+      "alias_of": "briefcase"
+    },
+    "notepad": {
+      "alias_of": "memo"
+    },
+    "write": {
+      "alias_of": "pencil"
+    },
+    "mail_letter": {
+      "alias_of": "envelope"
+    },
+    "parcel": {
+      "alias_of": "package"
+    },
+    "press": {
+      "alias_of": "newspaper"
+    },
+    "slate": {
+      "alias_of": "clapper"
+    },
+    "tv_set": {
+      "alias_of": "television"
+    },
+    "mobile": {
+      "alias_of": "phone"
+    },
+    "notebook": {
+      "alias_of": "laptop"
+    },
+    "game_die": {
+      "alias_of": "dice"
+    },
+    "jigsaw": {
+      "alias_of": "puzzle"
+    },
+    "pawn": {
+      "alias_of": "chess"
+    },
+    "bullseye": {
+      "alias_of": "dart"
+    },
+    "popper": {
+      "alias_of": "party"
+    },
+    "wrapped": {
+      "alias_of": "gift"
+    },
+    "string_instrument": {
+      "alias_of": "guitar"
+    },
+    "keyboard_instrument": {
+      "alias_of": "piano"
+    },
+    "audio_phones": {
+      "alias_of": "headphones"
+    },
+    "candlelight": {
+      "alias_of": "candle"
+    },
+    "magnifier": {
+      "alias_of": "search"
+    },
+    "padlock": {
+      "alias_of": "lock"
+    },
+    "safe": {
+      "alias_of": "lock"
+    },
+    "vault": {
+      "alias_of": "lock"
+    },
+    "open_lock": {
+      "alias_of": "unlock"
+    },
+    "mousetrap": {
+      "alias_of": "trap"
+    },
+    "blast_stick": {
+      "alias_of": "firecracker"
+    },
+    "kitchen_knife": {
+      "alias_of": "knife"
+    },
+    "wood_axe": {
+      "alias_of": "axe"
+    },
+    "arrow": {
+      "alias_of": "bow"
+    },
+    "crossed_swords": {
+      "alias_of": "swords"
+    },
+    "water_gun": {
+      "alias_of": "gun"
+    },
+    "defense": {
+      "alias_of": "shield"
+    },
+    "explosive": {
+      "alias_of": "bomb"
+    },
+    "collision": {
+      "alias_of": "boom"
+    },
+    "old_phone": {
+      "emoji": "☎️",
+      "notes": "symbol: dingbat telephone (text-default without VS16)"
+    },
+    "comet": {
+      "emoji": "☄️",
+      "notes": "symbol: dingbat comet"
+    },
+    "joker_card": {
+      "emoji": "🃏",
+      "notes": "symbol: playing-card joker (often off Western keyboards)"
+    },
+    "mahjong": {
+      "emoji": "🀄",
+      "notes": "symbol: mahjong red dragon (text-default without VS16)"
+    },
+    "yin_yang": {
+      "emoji": "☯️",
+      "notes": "symbol: yin yang"
+    },
+    "fleur_de_lis": {
+      "emoji": "⚜️",
+      "notes": "symbol: fleur-de-lis"
+    },
+    "trident": {
+      "emoji": "🔱",
+      "notes": "symbol: trident emblem"
+    },
+    "writing_hand": {
+      "emoji": "✍️",
+      "notes": "symbol: writing hand"
+    },
+    "pointing_up": {
+      "emoji": "☝️",
+      "notes": "symbol: index pointing up"
+    },
+    "white_smile": {
+      "emoji": "☺️",
+      "notes": "symbol: white smiling face (old dingbat smiley)"
+    },
+    "white_frown": {
+      "emoji": "☹️",
+      "notes": "symbol: white frowning face"
+    },
+    "old_keyboard": {
+      "emoji": "⌨️",
+      "notes": "symbol: keyboard"
+    },
+    "hot_springs": {
+      "emoji": "♨️",
+      "notes": "symbol: hot springs"
+    },
+    "banned": {
+      "emoji": "🈲",
+      "notes": "symbol: Japanese prohibited ideograph (keitai; often off Western keyboards)"
+    },
+    "secret_jp": {
+      "emoji": "㊙️",
+      "notes": "symbol: Japanese secret ideograph"
+    },
+    "congratulations_jp": {
+      "emoji": "㊗️",
+      "notes": "symbol: Japanese congratulations ideograph"
+    },
+    "bargain_jp": {
+      "emoji": "🈹",
+      "notes": "symbol: Japanese bargain ideograph"
+    },
+    "vacant_jp": {
+      "emoji": "🈳",
+      "notes": "symbol: Japanese vacant ideograph"
+    },
+    "beginner_mark": {
+      "emoji": "🔰",
+      "notes": "symbol: Japanese beginner chevron"
+    },
+    "red_circle": {
+      "emoji": "⭕",
+      "notes": "symbol: heavy large circle"
+    },
+    "curly_loop": {
+      "emoji": "➰",
+      "notes": "symbol: curly loop"
+    },
+    "double_curly": {
+      "emoji": "➿",
+      "notes": "symbol: double curly loop"
+    },
+    "sparkle": {
+      "emoji": "❇️",
+      "notes": "symbol: sparkle dingbat"
+    },
+    "eight_spoked": {
+      "emoji": "✳️",
+      "notes": "symbol: eight-spoked asterisk"
+    },
+    "eight_pointed": {
+      "emoji": "✴️",
+      "notes": "symbol: eight-pointed star"
+    },
+    "ballot_check": {
+      "emoji": "☑️",
+      "notes": "symbol: ballot box with check"
+    },
+    "part_alternation": {
+      "emoji": "〽️",
+      "notes": "symbol: part alternation mark"
+    },
+    "medical_symbol": {
+      "emoji": "⚕️",
+      "notes": "symbol: staff of aesculapius"
+    },
+    "info_mark": {
+      "emoji": "ℹ️",
+      "notes": "symbol: information source"
+    },
+    "card_spade": {
+      "emoji": "♠️",
+      "notes": "symbol: black spade suit"
+    },
+    "card_heart": {
+      "emoji": "♥️",
+      "notes": "symbol: black heart suit"
+    },
+    "card_diamond": {
+      "emoji": "♦️",
+      "notes": "symbol: black diamond suit"
+    },
+    "card_club": {
+      "emoji": "♣️",
+      "notes": "symbol: black club suit"
+    },
+    "be": {
+      "emoji": "🐝",
+      "role": "phonogram",
+      "notes": "phonogram: tagged-only rebus (be); same picture as bee"
+    },
+    "aye": {
+      "emoji": "👁️",
+      "role": "phonogram",
+      "notes": "phonogram: tagged-only rebus (I/aye); same picture as eye"
+    },
+    "inn": {
+      "emoji": "🏨",
+      "role": "phonogram",
+      "notes": "phonogram: tagged-only rebus (inn); same picture as hotel"
+    }
+  },
+  "aboutness": {
+    "healthcare": "hospital",
+    "health care": "hospital",
+    "medicare": "hospital",
+    "medicaid": "hospital",
+    "universal healthcare": "hospital",
+    "clinic": "hospital",
+    "quality care": "doctor",
+    "physician": "doctor",
+    "drug": "pill",
+    "drugs": "pill",
+    "pharma": "pill",
+    "pharmaceutical": "pill",
+    "prescription": "pill",
+    "medicine": "pill",
+    "medication": "pill",
+    "vaccine": "syringe",
+    "profit": "money",
+    "profits": "money",
+    "spend": "money",
+    "spends": "money",
+    "spending": "money",
+    "insurance": "money",
+    "revenue": "money",
+    "starship": "rocket",
+    "spacecraft": "rocket",
+    "space flight": "rocket",
+    "spaceflight": "rocket",
+    "space travel": "rocket",
+    "reflight": "rocket",
+    "re-flight": "rocket",
+    "booster": "rocket",
+    "killed": "skull",
+    "murdered": "skull",
+    "wounded": "injured",
+    "green beret": "soldier",
+    "green berets": "soldier",
+    "war veteran": "soldier",
+    "vietnam veteran": "soldier",
+    "army veteran": "soldier",
+    "sheriff": "cop",
+    "sheriffs": "cop",
+    "law enforcement": "cop",
+    "deputy": "cop",
+    "deputies": "cop",
+    "seaside": "sea",
+    "north atlantic": "sea",
+    "special forces": "soldier",
+    "mercenary": "soldier",
+    "supernatural": "ghost",
+    "paranormal": "ghost",
+    "destroy the world": "earth",
+    "marry": "ring",
+    "married": "ring",
+    "marriage": "ring",
+    "fiance": "ring",
+    "hitman": "gun",
+    "boy": "child",
+    "woods": "forest",
+    "injuring": "injured",
+    "tiger shark": "shark",
+    "hospitalized": "hospital",
+    "dies": "death",
+    "died": "death",
+    "engagement": "ring",
+    "rainfall": "rain",
+    "downpour": "rain",
+    "drizzle": "rain",
+    "blizzard": "snow",
+    "snowfall": "snow",
+    "snowflake": "snow",
+    "whiteout": "snow",
+    "twister": "tornado",
+    "whirlwind": "tornado",
+    "funnel cloud": "tornado",
+    "gale": "wind",
+    "gale force": "wind",
+    "thunderstorm": "lightning",
+    "thunderstorms": "lightning",
+    "thunderbolt": "lightning",
+    "aeroplane": "airplane",
+    "flight delayed": "airplane",
+    "flight delay": "airplane",
+    "jet engine": "airplane",
+    "railway": "train",
+    "rail yard": "train",
+    "city passenger shuttle": "bus",
+    "school bus": "bus",
+    "large freight hauler": "truck",
+    "articulated lorry": "truck",
+    "lorry": "truck",
+    "automobile": "car",
+    "motorist": "car",
+    "airliner": "airplane",
+    "ferry dock": "ship",
+    "ferry": "ship",
+    "high voltage": "lightning|exclamation",
+    "power lines": "lightning|exclamation",
+    "electric plug": "plug",
+    "gas station": "fuel_pump",
+    "visa status": "passport",
+    "throws a rock": "rock",
+    "threw a rock": "rock",
+    "fever": "sick",
+    "hypodermic": "syringe",
+    "shark-proof cage": "cage",
+    "shark proof cage": "cage",
+    "abandoned mine": "hole",
+    "the mine": "hole",
+    "a safe": "lock",
+    "the safe": "lock",
+    "weather app": "cloud|phone",
+    "bridal shower": "bride|gift",
+    "jet ski": "wave|boat",
+    "semi finals": "trophy|gold",
+    "flurry of activity": "run|alarm",
+    "dashing away": "run|door",
+    "sourdough": "bread",
+    "baguette": "bread",
+    "ale": "beer",
+    "stein": "beer",
+    "oktoberfest": "beer",
+    "octoberfest": "beer",
+    "cafe": "coffee",
+    "morning brew": "coffee",
+    "caffeine": "coffee",
+    "chai": "tea",
+    "toast to": "wine",
+    "pepperoni": "pizza",
+    "shortcake": "cake",
+    "malt beverage": "beer",
+    "oolong": "tea",
+    "sausage sandwich": "hotdog",
+    "soft drink": "soda",
+    "guacamole": "avocado",
+    "jalapeno": "chili",
+    "cocoa": "chocolate",
+    "lemonade": "lemon",
+    "candy stick": "lollipop",
+    "pina colada": "pineapple|cocktail",
+    "ill": "sick",
+    "illness": "sick",
+    "wounds": "injured",
+    "under investigation": "detective",
+    "crime scene investigation": "detective",
+    "bamboo": "panda",
+    "lgbt": "rainbow",
+    "lgbtq": "rainbow",
+    "golden hour": "sunset",
+    "cubicle": "office",
+    "photo": "camera",
+    "take a photo": "camera",
+    "horseshoe": "magnet",
+    "locked": "lock",
+    "accessibility": "wheelchair",
+    "snorkeling": "scuba",
+    "prayer beads": "necklace",
+    "award": "medal",
+    "lady": "woman",
+    "infant": "baby",
+    "newborn": "baby",
+    "pregnant": "woman|baby",
+    "kid": "child",
+    "toddler": "child",
+    "grandchild": "child",
+    "lips": "mouth",
+    "lipstick": "mouth",
+    "cloudburst": "rain",
+    "hailstone": "snow",
+    "raining": "rain",
+    "kitty": "cat",
+    "man's best friend": "dog",
+    "equine": "horse",
+    "dressage": "horse",
+    "pork": "pig",
+    "bumblebee": "bee",
+    "honeybee": "bee",
+    "mane": "lion",
+    "moo": "cow",
+    "tortoise": "turtle",
+    "terrapin": "turtle",
+    "sunny": "sun",
+    "sunshine": "sun",
+    "crescent": "moon",
+    "ramadan": "moon",
+    "deciduous": "tree",
+    "astronomy": "star",
+    "camping": "tent",
+    "chapel": "church",
+    "suburban": "house",
+    "suburbia": "house",
+    "busy streets": "city",
+    "steeple spire": "church",
+    "archer": "bow",
+    "hatchet": "axe",
+    "library": "book",
+    "hocho": "knife",
+    "snowy peak": "mountain",
+    "sandstorm": "desert",
+    "dune": "desert",
+    "moonlit": "night",
+    "musical note": "music",
+    "musical": "music",
+    "grizzly": "bear",
+    "antarctica": "penguin",
+    "eruption": "volcano",
+    "sailing": "sailboat",
+    "yacht": "sailboat",
+    "resort": "hotel",
+    "campus": "school",
+    "classroom": "school",
+    "skyscraper": "tower",
+    "dusk": "sunset",
+    "misty morning": "fog",
+    "thick mist": "fog",
+    "cab": "taxi",
+    "copter": "helicopter",
+    "cycling": "bicycle",
+    "subway": "metro",
+    "motorbike": "motorcycle",
+    "masjid": "mosque",
+    "call to prayer": "mosque",
+    "minaret": "mosque",
+    "martini": "cocktail",
+    "scotch": "whiskey",
+    "whisky": "whiskey",
+    "sparkling wine": "champagne",
+    "cheddar": "cheese",
+    "nigiri": "sushi",
+    "pine": "evergreen",
+    "toadstool": "mushroom",
+    "four-leaf": "clover",
+    "four leaf": "clover",
+    "fire truck": "fire_engine",
+    "hamburger": "burger",
+    "hot dog": "hotdog",
+    "frankfurter": "hotdog",
+    "pho": "ramen",
+    "gyoza": "dumpling",
+    "jiaozi": "dumpling",
+    "pierogi": "dumpling",
+    "potsticker": "dumpling",
+    "empanada": "dumpling",
+    "t-rex": "trex",
+    "sauropod": "dinosaur",
+    "brontosaurus": "dinosaur",
+    "diplodocus": "dinosaur",
+    "brachiosaurus": "dinosaur",
+    "sorcerer": "mage",
+    "sorceress": "mage",
+    "pixie": "fairy",
+    "dracula": "vampire",
+    "cowgirl": "cowboy",
+    "jack-o-lantern": "pumpkin",
+    "futbol": "soccer",
+    "stoplight": "traffic_light",
+    "eyeglasses": "glasses",
+    "earbud": "headphones",
+    "graduation": "graduate",
+    "maize": "corn",
+    "cemetery": "headstone",
+    "tombstone": "headstone",
+    "8ball": "pool",
+    "billiard": "pool",
+    "meatballs": "spaghetti",
+    "porkchop": "steak",
+    "lambchop": "steak",
+    "claus": "santa",
+    "hot pepper": "chili",
+    "orienteering": "compass",
+    "ringed planet": "saturn",
+    "home run": "baseball",
+    "hole in one": "golf",
+    "email": "envelope",
+    "slam dunk": "basketball",
+    "free throw": "basketball",
+    "three pointer": "basketball",
+    "touchdown": "football",
+    "puck": "hockey",
+    "karate": "martial_arts",
+    "judo": "martial_arts",
+    "taekwondo": "martial_arts",
+    "racquet": "tennis",
+    "surfing": "surf",
+    "surfer": "surf",
+    "icecream": "ice_cream",
+    "drumstick": "poultry",
+    "grape": "grapes",
+    "sleuth": "detective",
+    "painter": "artist",
+    "merperson": "mermaid",
+    "jester": "clown",
+    "microphone": "singer",
+    "spanner": "mechanic",
+    "hardhat": "worker",
+    "hard hat": "worker",
+    "theatre": "stage",
+    "theater": "stage",
+    "magician": "wand",
+    "hiking": "hike",
+    "selfie": "camera",
+    "bacteria": "microbe",
+    "amoeba": "microbe",
+    "arachnid": "spider",
+    "genetics": "dna",
+    "smoking": "cigarette",
+    "cartography": "map",
+    "bday": "birthday"
+  },
+  "dark_humor": [
+    "flight delayed",
+    "flight delay"
+  ]
+}

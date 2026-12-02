@@ -1,0 +1,199 @@
+group,title,text,cover,eg_word,notes
+weather,rainfall,the rainfall,rain,🌧️,liked slice
+weather,downpour,a sudden downpour,rain,🌧️,liked slice
+weather,drizzle,the drizzle,rain,🌧️,liked slice
+weather,blizzard,a blizzard hit,snow,❄️,liked slice
+weather,snowfall,snowfall overnight,snow,❄️,liked slice
+weather,snowflake,one snowflake,snow,❄️,liked slice
+weather,whiteout,a highway whiteout,snow,❄️,liked slice
+weather,twister,a twister touched down,tornado,🌪️,liked slice
+weather,whirlwind,a whirlwind,tornado,🌪️,liked slice
+weather,funnel cloud,a funnel cloud,tornado,🌪️,compound lock vs cloud
+weather,gale,a gale overnight,wind,💨,liked slice
+weather,gale force,gale-force conditions,wind,💨,liked slice
+weather,thunderstorm,a thunderstorm,lightning,⚡,liked slice
+weather,thunderstorms,the thunderstorms,lightning,⚡,liked slice
+weather,thunderbolt,a thunderbolt,lightning,⚡,liked slice
+weather,cloudburst,a cloudburst,rain,🌧️,qwen had tried heart
+weather,hailstone,hailstone,snow,❄️,qwen had tried heart
+transport,aeroplane,the aeroplane,airplane,✈️,liked slice
+transport,flight delayed,flight delayed,skull|airplane,💀✈️,dark humor: skull then plane
+transport,flight delay,flight delay,skull|airplane,💀✈️,dark humor: skull then plane
+transport,jet engine,a jet engine,airplane,✈️,not jet ski
+transport,airliner,the airliner,airplane,✈️,liked slice
+transport,railway,the railway,train,🚆,liked slice
+transport,rail yard,a rail yard,train,🚆,liked slice
+transport,city shuttle,city passenger shuttle,bus,🚌,liked slice
+transport,school bus,the school bus,bus,🚌,compound lock vs school
+transport,freight hauler,large freight hauler,truck,🚛,liked slice
+transport,articulated lorry,articulated lorry,truck,🚛,liked slice
+transport,lorry,a lorry,truck,🚛,liked slice
+transport,automobile,an automobile,car,🚗,liked slice
+transport,motorist,a motorist,car,🚗,liked slice
+transport,ferry dock,ferry dock,ship,🚢,liked slice
+transport,ferry,the ferry,ship,🚢,liked slice
+food,sourdough,the sourdough,bread,🍞,liked slice
+food,baguette,a baguette,bread,🍞,liked slice
+food,ale,an ale,beer,🍺,liked slice
+food,stein,a stein,beer,🍺,liked slice
+food,oktoberfest,oktoberfest,beer,🍺,liked slice
+food,cafe,the cafe,coffee,☕,liked slice
+food,morning brew,morning brew,coffee,☕,news paraphrase
+food,caffeine,caffeine,coffee,☕,liked slice
+food,pepperoni,pepperoni,pizza,🍕,liked slice
+food,shortcake,shortcake,cake,🍰,liked slice
+food,chai,a cup of chai,tea,🍵,lock vs coffee
+food,toast to,a toast to the couple,wine,🍷,salute not bread
+people,lady,the lady,woman,👩,liked slice
+people,infant,an infant,baby,👶,liked slice
+people,newborn,a newborn,baby,👶,liked slice
+people,pregnant,she is pregnant,woman|baby,👩👶,short word
+people,kid,the kid,child,🧒,liked slice
+people,toddler,a toddler,child,🧒,liked slice
+people,grandchild,a grandchild,child,🧒,liked slice
+people,lips,her lips,mouth,👄,liked slice
+people,lipstick,lipstick,mouth,👄,makeup lock
+animals,kitty,a kitty,cat,🐱,liked slice
+animals,best friend,man's best friend,dog,🐕,apostrophe cue
+animals,equine,equine,horse,🐴,liked slice
+animals,dressage,dressage,horse,🐴,liked slice
+animals,pork,pork,pig,🐷,meat lock vs steak
+animals,bumblebee,a bumblebee,bee,🐝,liked slice
+animals,honeybee,a honeybee,bee,🐝,liked slice
+animals,mane,a mane,lion,🦁,liked slice
+animals,moo,a moo,cow,🐮,liked slice
+animals,tortoise,a tortoise,turtle,🐢,liked slice
+animals,terrapin,a terrapin,turtle,🐢,liked slice
+sky,sunny,sunny,sun,☀️,liked slice
+sky,sunshine,the sunshine,sun,☀️,liked slice
+sky,crescent,a crescent,moon,🌙,liked slice
+sky,ramadan,ramadan,moon,🌙,liked slice
+sky,deciduous,deciduous,tree,🌳,liked slice
+sky,astronomy,astronomy,star,⭐,liked slice
+buildings,camping,camping,tent,⛺,liked slice
+buildings,chapel,a chapel,church,⛪,liked slice
+buildings,suburban,suburban,house,🏠,liked slice
+buildings,suburbia,suburbia,house,🏠,liked slice
+buildings,busy streets,busy streets,city,🏙️,liked slice
+buildings,steeple,steeple spire,church,⛪,liked slice
+objects,archer,an archer,bow,🏹,liked slice
+objects,hatchet,a hatchet,axe,🪓,liked slice
+objects,library,the library,book,📖,liked slice
+objects,hocho,a hocho,knife,🔪,liked slice
+leftover,snowy peak,snowy peak,mountain,⛰️,liked slice
+leftover,sandstorm,a sandstorm,desert,🏜️,liked slice
+leftover,dune,a dune,desert,🏜️,liked slice
+leftover,moonlit,moonlit,night,🌃,liked slice
+leftover,musical note,a musical note,music,🎵,liked slice
+leftover,musical,a musical,music,🎵,liked slice
+leftover,grizzly,a grizzly,bear,🐻,liked slice
+leftover,antarctica,antarctica,penguin,🐧,liked slice
+leftover,eruption,an eruption,volcano,🌋,liked slice
+leftover,sailing,sailing,sailboat,⛵,liked slice
+leftover,yacht,a yacht,sailboat,⛵,not ocean liner
+leftover,resort,the resort,hotel,🏨,not sailboat
+leftover,campus,the campus,school,🏫,liked slice
+leftover,classroom,a classroom,school,🏫,not school bus
+leftover,skyscraper,the skyscraper,tower,🗼,liked slice
+leftover,dusk,dusk,sunset,🌇,liked slice
+leftover,misty morning,a misty morning,fog,🌫️,not sunrise
+leftover,thick mist,thick mist,fog,🌫️,liked slice
+leftover,cab,a cab,taxi,🚕,liked slice
+leftover,copter,a copter,helicopter,🚁,liked slice
+leftover,cycling,cycling,bicycle,🚲,liked slice
+leftover,subway,the subway,metro,🚇,liked slice
+leftover,motorbike,a motorbike,motorcycle,🏍️,liked slice
+leftover,masjid,a masjid,mosque,🕌,liked slice
+leftover,call to prayer,call to prayer,mosque,🕌,liked slice
+leftover,minaret,a minaret,mosque,🕌,not tower
+leftover,martini,a martini,cocktail,🍸,liked slice
+leftover,scotch,scotch,whiskey,🥃,liked slice
+leftover,whisky,whisky,whiskey,🥃,spelling
+leftover,sparkling wine,sparkling wine,champagne,🍾,not wine glass
+leftover,cheddar,cheddar,cheese,🧀,liked slice
+leftover,nigiri,nigiri,sushi,🍣,liked slice
+leftover,pine,pine,evergreen,🌲,not deciduous tree
+leftover,toadstool,a toadstool,mushroom,🍄,liked slice
+leftover,four-leaf,four-leaf,clover,🍀,liked slice
+leftover,four leaf,four leaf,clover,🍀,unhyphenated
+leftover,fire truck,a fire truck,fire_engine,🚒,not articulated truck
+leftover,hot dog,a hot dog,hotdog,🌭,not hot plus dog
+leftover,hamburger,a hamburger,burger,🍔,liked slice
+leftover,frankfurter,a frankfurter,hotdog,🌭,liked slice
+leftover,pho,pho,ramen,🍜,liked slice
+leftover,gyoza,gyoza,dumpling,🥟,liked slice
+leftover,jiaozi,jiaozi,dumpling,🥟,liked slice
+leftover,pierogi,pierogi,dumpling,🥟,liked slice
+leftover,potsticker,a potsticker,dumpling,🥟,liked slice
+leftover,empanada,an empanada,dumpling,🥟,liked slice
+leftover,t-rex,a t-rex,trex,🦖,liked slice
+leftover,sauropod,a sauropod,dinosaur,🦕,liked slice
+leftover,brontosaurus,a brontosaurus,dinosaur,🦕,liked slice
+leftover,sorcerer,a sorcerer,mage,🧙,liked slice
+leftover,pixie,a pixie,fairy,🧚,liked slice
+leftover,dracula,dracula,vampire,🧛,liked slice
+leftover,cowgirl,a cowgirl,cowboy,🤠,liked slice
+leftover,jack-o-lantern,jack-o-lantern,pumpkin,🎃,liked slice
+leftover,futbol,futbol,soccer,⚽,liked slice
+leftover,stoplight,a stoplight,traffic_light,🚦,liked slice
+leftover,eyeglasses,eyeglasses,glasses,👓,liked slice
+leftover,earbud,an earbud,headphones,🎧,liked slice
+leftover,graduation,graduation,graduate,🎓,liked slice
+leftover,maize,maize,corn,🌽,liked slice
+leftover,cemetery,a cemetery,headstone,🪦,liked slice
+leftover,tombstone,a tombstone,headstone,🪦,liked slice
+leftover,8ball,8ball,pool,🎱,liked slice
+leftover,billiard,billiard,pool,🎱,liked slice
+leftover,meatballs,meatballs,spaghetti,🍝,liked slice
+leftover,porkchop,a porkchop,steak,🥩,liked slice
+leftover,claus,claus,santa,🎅,liked slice
+leftover,hot pepper,hot pepper,chili,🌶️,not hot face
+leftover,orienteering,orienteering,compass,🧭,liked slice
+leftover,ringed planet,a ringed planet,saturn,🪐,liked slice
+leftover,home run,a home run,baseball,⚾,not home plus run
+leftover,hole in one,a hole in one,golf,⛳,not hole
+leftover,email,email,envelope,✉️,one word
+leftover,slam dunk,a slam dunk,basketball,🏀,liked slice
+leftover,free throw,a free throw,basketball,🏀,liked slice
+leftover,three pointer,a three pointer,basketball,🏀,liked slice
+leftover,touchdown,a touchdown,football,🏈,liked slice
+leftover,puck,a puck,hockey,🏒,liked slice
+leftover,karate,karate,martial_arts,🥋,liked slice
+leftover,judo,judo,martial_arts,🥋,liked slice
+leftover,taekwondo,taekwondo,martial_arts,🥋,liked slice
+leftover,racquet,a racquet,tennis,🎾,liked slice
+leftover,surfing,surfing,surf,🏄,liked slice
+leftover,surfer,a surfer,surf,🏄,liked slice
+leftover,icecream,icecream,ice_cream,🍦,one word
+leftover,drumstick,a drumstick,poultry,🍗,not drum
+leftover,grape,a grape,grapes,🍇,singular
+leftover,sleuth,a sleuth,detective,🕵️,liked slice
+leftover,painter,a painter,artist,🎨,liked slice
+leftover,merperson,a merperson,mermaid,🧜,liked slice
+leftover,jester,a jester,clown,🤡,liked slice
+leftover,microphone,a microphone,singer,🎤,liked slice
+leftover,spanner,a spanner,mechanic,🔧,liked slice
+leftover,hardhat,a hardhat,worker,👷,liked slice
+leftover,theatre,theatre,stage,🎭,liked slice
+leftover,magician,a magician,wand,🪄,liked slice
+leftover,hiking,hiking,hike,🥾,liked slice
+leftover,selfie,a selfie,camera,📷,liked slice
+leftover,bacteria,bacteria,microbe,🦠,liked slice
+leftover,amoeba,an amoeba,microbe,🦠,liked slice
+leftover,arachnid,an arachnid,spider,🕷️,liked slice
+leftover,genetics,genetics,dna,🧬,liked slice
+leftover,smoking,smoking,cigarette,🚬,liked slice
+leftover,cartography,cartography,map,🗺️,liked slice
+leftover,bday,bday,birthday,🎂,liked slice
+trap,weather app,the weather app,cloud|phone,☁️📱,app not rain
+trap,bridal shower,a bridal shower,bride|gift,👰🎁,wedding gift not rain
+trap,jet ski,jet ski,wave|boat,🌊🚤,watercraft not airplane
+trap,semi finals,semi finals,trophy|gold,🏆🥇,tournament not truck
+trap,school closed,a school closed,school,🏫,school bus lock must not steal this
+trap,flurry,in a flurry of activity,run|alarm,🏃⏰,hurry not snow
+trap,dashing away,dashing away,run|door,🏃🚪,leaving not wind
+trap,high voltage,high voltage lines,lightning|exclamation,⚡❗,zap plus bang
+trap,loaf around,loaf around,,,must not pick bread
+trap,chocolate bar,chocolate bar,chocolate,🍫,not beer
+trap,bar exam,the bar exam,,,must not pick beer
+trap,restaurant,at the restaurant,,,must not pick bread or wine
